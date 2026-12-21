@@ -1,0 +1,37 @@
+# Dependencies & package manager caches
+node_modules/
+.pnpm-store/
+
+# Nuxt build & generated files
+meditwin-dashboard/.nuxt/
+meditwin-dashboard/.output/
+meditwin-dashboard/.nitro/
+meditwin-dashboard/.cache/
+meditwin-dashboard/.data/
+meditwin-dashboard/dist/
+
+# Environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Unrelated files in parent workspace excluded from MediTwin repository
+/index.html
+/server.js
+/package.json
+/js/
+/styles/
+/MedTwin_Project_Documentation.pdf
